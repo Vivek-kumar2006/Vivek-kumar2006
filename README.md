@@ -1,73 +1,30 @@
 <h1 align="center">Hi 👋, I'm Vivek Kumar</h1>
-<p align="center"><strong>Backend Developer · Agentic AI Engineer · India</strong></p>
+<h3 align="center">A passionate Backend and Agentic AI Engineer from India</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=1600&color=22D3EE&background=0D1117&center=true&vCenter=true&width=580&height=62&lines=%24+build+APIs+with+Node.js;%24+connect+agents+to+tools+with+MCP;%24+retrieve+context+with+RAG" alt="Building APIs, connecting agents to tools, and retrieving context" />
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/vivek-kumar-9026b1324/"><img src="https://img.shields.io/badge/LinkedIn-155E75?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@vivekkumar.iiit1509"><img src="https://img.shields.io/badge/Medium-172033?style=for-the-badge&logo=medium" alt="Medium" /></a>
-  <a href="https://twitter.com/kumar80281"><img src="https://img.shields.io/badge/Kumar80281-172033?style=for-the-badge&logo=x" alt="X / Twitter" /></a>
-  <a href="mailto:vivekkumar.iiit1509@gmail.com"><img src="https://img.shields.io/badge/Email-172033?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/1-8mG8RYSvecSEuFJrC6faC9azfCym8U4/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-6042A6?style=for-the-badge" alt="Résumé" /></a>
-</p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=vivek-kumar2006&label=Profile%20views&color=0e75b6&style=flat" alt="vivek-kumar2006" /> </p>
 
-I build backend services and AI agents. Right now, I’m exploring how agents decide which tool to call, what context to retrieve, and when to ask for help.
+- 🔭 I’m currently working on [DocFlow](https://github.com/Vivek-kumar2006/DocFlow-Agent)
 
-🚀 Featured projects
+- 🌱 I’m currently learning **Agentic AI**
 
-Project
+- 👯 I’m looking to collaborate on [Opportunity-Tracker](https://github.com/Vivek-kumar2006/Opportunity-Tracker)
 
-What I’m working on
+- 👨‍💻 All of my projects are available at [https://github.com/Vivek-kumar2006/](https://github.com/Vivek-kumar2006/)
 
-DocFlow
+- 📝 I regularly write articles on [https://medium.com/@vivekkumar.iiit1509](https://medium.com/@vivekkumar.iiit1509)
 
-My current focus is using AI agents to work with documents.
+- 💬 Ask me about **MCP,RAG,Agent Workflows**
 
-Opportunity Tracker
+- 📫 How to reach me **vivekkumar.iiit1509@gmail.com**
 
-I’m looking for collaborators to help build a better way to track opportunities.
+- 📄 Know about my experiences [https://drive.google.com/file/d/1-8mG8RYSvecSEuFJrC6faC9azfCym8U4/view?usp=sharing](https://drive.google.com/file/d/1-8mG8RYSvecSEuFJrC6faC9azfCym8U4/view?usp=sharing)
 
-Browse all repositories →
-
-🛠️ Tech stack
-
-Area
-
-Tools
-
-Agentic AI
-
-MCP · Retrieval-augmented generation (RAG) · Agent workflows
-
-Languages
-
-Python · TypeScript · JavaScript
-
-Backend & messaging
-
-Node.js · Express · RabbitMQ · Appwrite
-
-Data & caching
-
-PostgreSQL · MongoDB · Redis
-
-Infrastructure
-
-AWS · Docker · Nginx · Git
-
-Frontend & design
-
-React · HTML · CSS · Photoshop
-
-📊 GitHub stats & contribution streak
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Vivek-kumar2006&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&border_color=30363D" alt="Vivek Kumar's GitHub stats" />
-  <img width="50%" src="https://streak-stats.demolab.com/?user=Vivek-kumar2006&background=0D1117&border=30363D&ring=A78BFA&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=E2E8F0&dates=94A3B8&stroke=30363D" alt="Vivek Kumar's contribution streak" />
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://twitter.com/kumar80281" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kumar80281" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/vivek-kumar-9026b1324/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vivek-kumar-9026b1324/" height="30" width="40" /></a>
+<a href="https://medium.com/@vivekkumar.iiit1509" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@vivekkumar.iiit1509" height="30" width="40" /></a>
 </p>
 
-<p align="center">
-  <a href="https://medium.com/@vivekkumar.iiit1509">Read my articles</a> · <a href="mailto:vivekkumar.iiit1509@gmail.com">Let’s talk about agent workflows</a>
-</p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=vivek-kumar2006&label=Profile%20views&color=155e75&style=flat" alt="Profile views" /></p>
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
