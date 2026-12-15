@@ -1,9 +1,6 @@
 
 <img width="720" height="211" alt="image" src="https://github.com/user-attachments/assets/a9b116d0-83e0-482a-a4ef-92c0b49f66e2" />
 
-
-![Vivek Kumar — Backend Developer and Agentic AI Engineer](header.svg)
-
 <p align="center">
   <a href="https://www.linkedin.com/in/vivek-kumar-9026b1324/"><img src="https://img.shields.io/badge/LinkedIn-11695E?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://medium.com/@vivekkumar.iiit1509"><img src="https://img.shields.io/badge/Medium-172033?style=for-the-badge&logo=medium" alt="Medium" /></a>
