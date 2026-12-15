@@ -1,6 +1,8 @@
-![Vivek Kumar — Backend Developer and Agentic AI Engineer]
-<img width="707" height="211" alt="image" src="https://github.com/user-attachments/assets/a9b116d0-83e0-482a-a4ef-92c0b49f66e2" />
 
+<img width="720" height="211" alt="image" src="https://github.com/user-attachments/assets/a9b116d0-83e0-482a-a4ef-92c0b49f66e2" />
+
+
+![Vivek Kumar — Backend Developer and Agentic AI Engineer](header.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vivek-kumar-9026b1324/"><img src="https://img.shields.io/badge/LinkedIn-11695E?style=for-the-badge" alt="LinkedIn" /></a>
@@ -41,14 +43,27 @@ A place to keep track of opportunities. Want to contribute? Tell me which part o
 
 ## Engineering toolkit
 
-![Python, TypeScript, JavaScript, Node.js, Express, PostgreSQL, Redis, MongoDB, RabbitMQ, Docker, AWS, Nginx and Git](https://skillicons.dev/icons?i=py,ts,js,nodejs,express,postgres,redis,mongodb,rabbitmq,docker,aws,nginx,git&theme=dark&perline=13)
+### 01 · Agentic AI
 
-<details>
-<summary>Frontend, design & other tools</summary>
+I’m exploring how to build tool-using agents with these frameworks, APIs and techniques.
+
+![LangChain](https://img.shields.io/badge/LangChain-101C2B?style=for-the-badge&logo=langchain&logoColor=69F7D8) ![LangGraph](https://img.shields.io/badge/LangGraph-101C2B?style=for-the-badge&logo=langgraph&logoColor=A78BFA) ![Groq API](https://img.shields.io/badge/Groq%20API-101C2B?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-101C2B?style=for-the-badge&logo=modelcontextprotocol&logoColor=69F7D8) ![RAG](https://img.shields.io/badge/RAG-101C2B?style=for-the-badge)
+
+### 02 · Development
+
+**Languages, backend & messaging**
+
+![Python, TypeScript, JavaScript, Node.js, Express and RabbitMQ](https://skillicons.dev/icons?i=py,ts,js,nodejs,express,rabbitmq&theme=dark)
+
+**Databases & infrastructure**
+
+![PostgreSQL, Redis, MongoDB, Docker, AWS, Nginx and Git](https://skillicons.dev/icons?i=postgres,redis,mongodb,docker,aws,nginx,git&theme=dark)
+
+**Frontend, design & app services**
+
+![React, HTML, CSS, Photoshop and Appwrite](https://skillicons.dev/icons?i=react,html,css,ps,appwrite&theme=dark)
 
 React · HTML · CSS · Photoshop · Appwrite
-
-</details>
 
 ## GitHub activity
 
